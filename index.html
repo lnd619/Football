@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101b2d">
+<title>FOOTZONE — Le football en direct</title>
+<style>
+:root{--bg:#0b1220;--panel:#121e31;--panel2:#192840;--line:#263954;--text:#f4f7fb;--muted:#9aabc2;--lime:#c8f169;--blue:#6aa9ff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font:15px/1.5 Inter,system-ui,-apple-system,Segoe UI,sans-serif}
+header{position:sticky;top:0;z-index:10;background:#0b1220ed;border-bottom:1px solid var(--line);backdrop-filter:blur(14px)}
+.nav{max-width:1180px;margin:auto;padding:14px 22px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-weight:950;letter-spacing:1.5px;font-size:23px}.brand span{color:var(--lime)}nav{display:flex;gap:20px;flex-wrap:wrap}nav a{color:var(--muted);text-decoration:none;font-weight:650}nav a:hover,nav a.active{color:var(--lime)}button{cursor:pointer;border:0;border-radius:12px;padding:11px 16px;font-weight:800;background:var(--lime);color:#15200a}button.secondary{background:var(--panel2);color:var(--text);border:1px solid var(--line)}
+main{max-width:1180px;margin:auto;padding:28px 22px 70px}.hero{display:grid;grid-template-columns:1.25fr .75fr;gap:18px}.hero-main{min-height:320px;padding:34px;border-radius:24px;background:radial-gradient(circle at 85% 20%,#345b48 0,transparent 35%),linear-gradient(125deg,#203b36,#17283c 65%,#142137);display:flex;flex-direction:column;justify-content:space-between;overflow:hidden}.eyebrow{color:var(--lime);font-weight:850;text-transform:uppercase;letter-spacing:1.8px;font-size:12px}.hero h1{font-size:clamp(34px,5vw,58px);line-height:1.02;margin:14px 0;max-width:650px}.hero p{color:#d0dbe7;max-width:560px}.hero-side{background:var(--panel);border:1px solid var(--line);border-radius:24px;padding:24px;display:flex;flex-direction:column;justify-content:space-between}.score{display:flex;align-items:center;justify-content:space-between;padding:15px 0;border-bottom:1px solid var(--line)}.team{display:flex;align-items:center;gap:10px;font-weight:750}.crest{width:34px;height:34px;border-radius:10px;background:var(--panel2);display:grid;place-items:center;font-size:19px}.score strong{font-size:20px}.muted{color:var(--muted)}.section{margin-top:42px}.section-head{display:flex;justify-content:space-between;align-items:end;gap:12px;margin-bottom:16px}.section h2{font-size:25px;margin:0}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:20px}.tag{display:inline-block;background:#293b2a;color:var(--lime);padding:5px 9px;border-radius:999px;font-size:11px;font-weight:850;text-transform:uppercase}.card h3{margin:12px 0 7px;font-size:19px}.card p{color:var(--muted);margin:0}.table-wrap{overflow:auto;background:var(--panel);border:1px solid var(--line);border-radius:18px}table{width:100%;border-collapse:collapse;min-width:500px}th,td{text-align:left;padding:14px 17px;border-bottom:1px solid var(--line)}th{color:var(--muted);font-size:12px;text-transform:uppercase;letter-spacing:1px}tr:last-child td{border:0}.rank{color:var(--lime);font-weight:900}.club{font-weight:750}.form{display:flex;gap:10px;flex-wrap:wrap}.form input,.form select{background:#0d1728;color:var(--text);border:1px solid var(--line);border-radius:11px;padding:12px;min-width:0}.form input{flex:1}.result{margin-top:12px;color:var(--lime);font-weight:750;min-height:24px}.players{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.player{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:17px}.player .number{font-size:12px;color:var(--lime);font-weight:900}.player h3{margin:5px 0}.player p{margin:0;color:var(--muted);font-size:13px}.footer{border-top:1px solid var(--line);padding:25px 22px;color:var(--muted);text-align:center}.notice{font-size:12px;color:var(--muted);margin-top:12px}
+@media(max-width:800px){.hero{grid-template-columns:1fr}.cards{grid-template-columns:1fr}.players{grid-template-columns:repeat(2,1fr)}nav{gap:12px}.nav{align-items:flex-start;flex-direction:column}.hero-main{min-height:280px}}
+@media(max-width:430px){main{padding:18px 14px 50px}.players{grid-template-columns:1fr 1fr}.hero-main{padding:24px}.hero-side{padding:18px}}
+</style>
+</head>
+<body>
+<header><div class="nav"><a class="brand" href="#" style="color:white;text-decoration:none">FOOT<span>ZONE</span></a><nav><a class="active" href="#accueil">Accueil</a><a href="#actus">Actualités</a><a href="#classement">Classement</a><a href="#joueurs">Joueurs</a><a href="#pronostics">Pronostics</a></nav><button class="secondary" onclick="document.querySelector('#pronostics').scrollIntoView()">Jouer ⚽</button></div></header>
+<main id="accueil">
+<section class="hero">
+<div class="hero-main"><div><div class="eyebrow">Le rendez-vous des passionnés</div><h1>Le football.<br>Sans filtre.</h1><p>Les grandes compétitions, les clubs qui font vibrer et les joueurs à suivre. Toute l'actu foot réunie au même endroit.</p></div><div><a href="#actus"><button>Explorer FOOTZONE →</button></a></div></div>
+<aside class="hero-side"><div><div class="eyebrow">Affiche à suivre</div><h2 style="margin:8px 0 2px">Le choc du week-end</h2><p class="muted" style="margin:0">Exemple de rencontre · données de démonstration</p></div>
+<div class="score"><div class="team"><span class="crest">⚪</span> Real Madrid</div><strong>—</strong><div class="team">Barcelone <span class="crest">🔵</span></div></div>
+<div class="muted">Un grand classique du football européen.</div></aside>
+</section>
+<section class="section" id="actus"><div class="section-head"><div><div class="eyebrow">À la une</div><h2>Les dernières histoires</h2></div><span class="muted">Édition démo</span></div>
+<div class="cards">
+<article class="card"><span class="tag">Analyse</span><h3>Le milieu de terrain, clé du match</h3><p>Pressing, récupération et créativité : pourquoi la bataille du milieu peut tout changer.</p></article>
+<article class="card"><span class="tag">Tactique</span><h3>Le pressing haut expliqué</h3><p>Comment une équipe peut récupérer le ballon rapidement en coordonnant ses déplacements.</p></article>
+<article class="card"><span class="tag">Focus joueur</span><h3>Les jeunes talents à suivre</h3><p>Technique, vision du jeu et personnalité : les qualités qui font la différence.</p></article>
+</div></section>
+<section class="section" id="classement"><div class="section-head"><div><div class="eyebrow">Championnat</div><h2>Classement — exemple</h2></div><span class="muted">Données fictives</span></div>
+<div class="table-wrap"><table><thead><tr><th>#</th><th>Club</th><th>MJ</th><th>V</th><th>N</th><th>D</th><th>Pts</th></tr></thead><tbody>
+<tr><td class="rank">1</td><td class="club">🔵 Paris FC</td><td>10</td><td>7</td><td>2</td><td>1</td><td><b>23</b></td></tr>
+<tr><td class="rank">2</td><td class="club">🔴 Olympique Lyonnais</td><td>10</td><td>7</td><td>1</td><td>2</td><td><b>22</b></td></tr>
+<tr><td class="rank">3</td><td class="club">🟡 Marseille</td><td>10</td><td>6</td><td>2</td><td>2</td><td><b>20</b></td></tr>
+<tr><td>4</td><td class="club">⚪ Monaco</td><td>10</td><td>5</td><td>3</td><td>2</td><td><b>18</b></td></tr>
+<tr><td>5</td><td class="club">🟢 Lille</td><td>10</td><td>5</td><td>2</td><td>3</td><td><b>17</b></td></tr>
+</tbody></table></div><p class="notice">Ce classement est une maquette et ne représente pas le classement réel d'une compétition.</p></section>
+<section class="section" id="joueurs"><div class="section-head"><div><div class="eyebrow">Stars & talents</div><h2>Joueurs à suivre</h2></div></div><div class="players">
+<div class="player"><div class="number">01 / ATTAQUANT</div><h3>Kylian Mbappé</h3><p>Vitesse · appels · finition</p></div>
+<div class="player"><div class="number">02 / ATTAQUANT</div><h3>Erling Haaland</h3><p>Puissance · placement · efficacité</p></div>
+<div class="player"><div class="number">03 / AILIER</div><h3>Lamine Yamal</h3><p>Dribble · créativité · vision</p></div>
+<div class="player"><div class="number">04 / MILIEU</div><h3>Jude Bellingham</h3><p>Projection · activité · technique</p></div>
+</div></section>
+<section class="section" id="pronostics"><div class="section-head"><div><div class="eyebrow">À toi de jouer</div><h2>Ton pronostic</h2></div></div>
+<div class="card"><p style="margin-top:0">Imagine le score d'un match. C'est un mini-jeu gratuit, sans mise d'argent.</p><div class="form"><select id="home"><option>Real Madrid</option><option>Manchester City</option><option>PSG</option><option>Marseille</option></select><input id="hscore" type="number" min="0" max="20" value="2" aria-label="Buts équipe 1"><span style="align-self:center">—</span><input id="ascore" type="number" min="0" max="20" value="1" aria-label="Buts équipe 2"><select id="away"><option>Barcelone</option><option>Liverpool</option><option>Real Madrid</option><option>Lyon</option></select><button onclick="predict()">Valider</button></div><div class="result" id="prediction" aria-live="polite"></div></div></section>
+</main><footer class="footer">FOOTZONE © 2026 · Site démo créé pour les passionnés de football.</footer>
+<script>
+function predict(){const h=document.getElementById('hscore'),a=document.getElementById('ascore'),home=document.getElementById('home').value,away=document.getElementById('away').value;const x=Number(h.value),y=Number(a.value),out=document.getElementById('prediction');if(h.value===''||a.value===''||x<0||y<0||x>20||y>20||!Number.isInteger(x)||!Number.isInteger(y)){out.textContent='Entre un score entier entre 0 et 20.';return}if(home===away){out.textContent='Choisis deux équipes différentes.';return}let verdict=x>y?home+' gagne !':x<y?away+' gagne !':'Match nul !';out.textContent='Pronostic enregistré : '+home+' '+x+'–'+y+' '+away+'. '+verdict+' (simulation uniquement)';}
+document.querySelectorAll('nav a').forEach(a=>a.addEventListener('click',()=>{document.querySelectorAll('nav a').forEach(n=>n.classList.remove('active'));a.classList.add('active')}));
+</script>
+</body></html>
